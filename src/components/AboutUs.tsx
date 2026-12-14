@@ -93,80 +93,18 @@ export default function AboutUs() {
             </div>
           </div>
 
-          {/* Editorial Standards & Specialist Bios for E-E-A-T */}
+          {/* Our Approach */}
           <div className="space-y-6 pt-6 border-t border-zinc-200/50 dark:border-zinc-850">
             <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-violet-500" />
-              Editorial Board &amp; Authority
+              Our Approach
             </h2>
             <p className="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed">
-              At NameFuse, our content is overseen by senior industry consultants and identity engineers. We do not generate automatic advice; every guide, framework, and strategy we publish is backed by real-world branding consultants, digital safety experts, and esports professionals.
+              NameFuse is a free tool for people who want fresh username ideas. The names it produces are suggestions built from rule-based combinations of words, prefixes, suffixes, and the keywords you enter. The guides and articles on this site are general informational content written to help you think through your choices.
             </p>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
-              <div className="p-4 rounded-xl border border-zinc-200/65 dark:border-zinc-850 bg-white dark:bg-zinc-900/10 space-y-2.5">
-                <div className="flex items-center gap-3">
-                  <img
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80"
-                    alt="Alex Rivers"
-                    className="w-10 h-10 rounded-full object-cover border border-violet-500/20"
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    width={40}
-                    height={40}
-                  />
-                  <div>
-                    <h4 className="font-bold text-zinc-850 dark:text-zinc-200 text-xs sm:text-sm">Alex Rivers</h4>
-                    <span className="text-[10px] text-zinc-400 dark:text-zinc-500 block">Gaming Identity Specialist</span>
-                  </div>
-                </div>
-                <p className="text-zinc-500 dark:text-zinc-400 text-xs leading-relaxed">
-                  Esports analyst and former competitive tag coordinator with 10+ years analyzing in-game name resonance.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-xl border border-zinc-200/65 dark:border-zinc-850 bg-white dark:bg-zinc-900/10 space-y-2.5">
-                <div className="flex items-center gap-3">
-                  <img
-                    src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&h=80&q=80"
-                    alt="Sarah Chen"
-                    className="w-10 h-10 rounded-full object-cover border border-violet-500/20"
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    width={40}
-                    height={40}
-                  />
-                  <div>
-                    <h4 className="font-bold text-zinc-850 dark:text-zinc-200 text-xs sm:text-sm">Sarah Chen</h4>
-                    <span className="text-[10px] text-zinc-400 dark:text-zinc-500 block">Brand Architect &amp; Strategist</span>
-                  </div>
-                </div>
-                <p className="text-zinc-500 dark:text-zinc-400 text-xs leading-relaxed">
-                  Consults for creators and visual handles, optimizing cross-platform discovery and trademark clearance.
-                </p>
-              </div>
-
-              <div className="p-4 rounded-xl border border-zinc-200/65 dark:border-zinc-850 bg-white dark:bg-zinc-900/10 space-y-2.5">
-                <div className="flex items-center gap-3">
-                  <img
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&h=80&q=80"
-                    alt="Marcus Vance"
-                    className="w-10 h-10 rounded-full object-cover border border-violet-500/20"
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    width={40}
-                    height={40}
-                  />
-                  <div>
-                    <h4 className="font-bold text-zinc-850 dark:text-zinc-200 text-xs sm:text-sm">Marcus Vance</h4>
-                    <span className="text-[10px] text-zinc-400 dark:text-zinc-500 block">Cybersecurity Analyst</span>
-                  </div>
-                </div>
-                <p className="text-zinc-500 dark:text-zinc-400 text-xs leading-relaxed">
-                  Identity security analyst specializing in open-source intelligence (OSINT) and pseudonymous burner systems.
-                </p>
-              </div>
-            </div>
+            <p className="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed">
+              Our content is not professional branding, legal, trademark, or security advice, and we cannot guarantee that a generated name is available. Please check availability on the platform itself before you commit to a handle.
+            </p>
           </div>
 
           {/* Contact callout */}
