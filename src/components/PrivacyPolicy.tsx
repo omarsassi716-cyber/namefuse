@@ -16,7 +16,7 @@ export default function PrivacyPolicy() {
             Privacy Policy
           </h1>
           <p className="text-zinc-500 dark:text-zinc-500 text-sm">
-            Last Updated: July 23, 2026
+            Last Updated: December 17, 2026
           </p>
         </div>
 
@@ -60,8 +60,20 @@ export default function PrivacyPolicy() {
               If you contact us directly, we may receive additional information about you such as your name, email address, phone number, the contents of the message and/or attachments you may send us, and any other information you may choose to provide.
             </p>
             <p>
-              When you use our generator, we do <strong>not</strong> require or collect any of your social media passwords, personal profile statistics, or financial data. All calculations, username filtering, and styling selections happen procedurally.
-            </p>
+  When you use our generator, NameFuse does not require your social media
+  passwords, personal profile statistics, or financial data.
+</p>
+<p>
+  To generate usernames, the information you enter, including your seed
+  keyword, selected goal, preferred style, and generation filters, is sent
+  from our server to Google's Gemini API for processing and generating
+  username suggestions.
+</p>
+<p>
+  Google processes these requests under its applicable privacy policy
+  and terms. Please avoid entering sensitive personal information
+  into the generator.
+</p>
           </section>
 
           <section className="space-y-4">
