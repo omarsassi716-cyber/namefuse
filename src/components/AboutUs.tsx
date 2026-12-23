@@ -36,21 +36,22 @@ NameFuse is a username generation tool that combines rule-based methods with opt
               </p>
             </div>
             
-            <div className="space-y-4">
-              <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <Cpu className="w-5 h-5 text-violet-500" />
-                How It Works
-              </h2>
-              <p>
-                NameFuse does not rely on simple random-string libraries. Instead, our <strong>Procedural Syllable Engine</strong> evaluates:
-              </p>
-              <ul className="list-disc list-inside space-y-2 text-zinc-600 dark:text-zinc-400 pl-2">
-                <li><strong>Alliteration Rhythms:</strong> Combining matching vowel/consonant paths for punchy pronunciation.</li>
-                <li><strong>Platform Restrictions:</strong> Strict sanitization according to maximum length and permitted characters (such as underscores and periods).</li>
-                <li><strong>Stylistic Moods:</strong> Curating specific prefixes and suffixes for Aesthetic, Gaming, Creative, Professional, or Funny vibes.</li>
-              </ul>
-            </div>
-          </div>
+         
+<div className="space-y-4">
+  <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
+    <Cpu className="w-5 h-5 text-violet-500" />
+    How It Works
+  </h2>
+  <p>
+    NameFuse combines rule-based username generation with optional AI-powered suggestions through Google Gemini. The generation process considers:
+  </p>
+  <ul className="list-disc list-inside space-y-2 text-zinc-600 dark:text-zinc-400 pl-2">
+    <li><strong>Username Patterns:</strong> Combining words, prefixes, and suffixes to create distinctive username ideas.</li>
+    <li><strong>Platform Restrictions:</strong> Applying supported character and length settings for different platforms.</li>
+    <li><strong>Stylistic Moods:</strong> Offering styles such as Aesthetic, Gaming, Creative, Professional, and Funny.</li>
+  </ul>
+</div>
+</div>
 
                    {/* Three Key Values cards */}
           <div className="space-y-6">
