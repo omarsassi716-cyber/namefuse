@@ -16,8 +16,7 @@ export default function AboutUs() {
             About NameFuse
           </h1>
           <p className="text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-            NameFuse is a premier procedural generator engine built to synthesize original, brandable, and memorable usernames for digital creators, businesses, and gamers.
-          </p>
+NameFuse is a username generation tool that combines rule-based methods with optional AI-powered suggestions to help digital creators, businesses, and gamers discover distinctive username ideas.          </p>
         </div>
 
         {/* Content Section */}
@@ -53,20 +52,20 @@ export default function AboutUs() {
             </div>
           </div>
 
-          {/* Three Key Values cards */}
+                   {/* Three Key Values cards */}
           <div className="space-y-6">
             <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-100 text-center">
               Our Core Principles
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-              
+
               <div className="p-5 rounded-2xl border border-zinc-200 dark:border-zinc-850 bg-zinc-100/50 dark:bg-zinc-900/20 text-center space-y-3">
                 <div className="w-10 h-10 rounded-xl bg-violet-600/10 text-violet-500 dark:text-violet-400 flex items-center justify-center mx-auto border border-violet-500/10">
                   <Cpu className="w-5 h-5" />
                 </div>
-                <h3 className="font-bold text-zinc-800 dark:text-zinc-200 text-sm sm:text-base">No AI Slop</h3>
+                <h3 className="font-bold text-zinc-800 dark:text-zinc-200 text-sm sm:text-base">Smart Generation</h3>
                 <p className="text-zinc-500 dark:text-zinc-500 text-xs sm:text-sm">
-                  We don&apos;t output chaotic combinations or generic formulas. Every name generated has a deliberate rhythmic pattern.
+                  NameFuse combines rule-based generation with optional AI-powered suggestions to help create distinctive and memorable usernames.
                 </p>
               </div>
 
@@ -76,7 +75,7 @@ export default function AboutUs() {
                 </div>
                 <h3 className="font-bold text-zinc-800 dark:text-zinc-200 text-sm sm:text-base">Data Privacy</h3>
                 <p className="text-zinc-500 dark:text-zinc-500 text-xs sm:text-sm">
-                  We never ask for your passwords, email subscriptions, or social profiles. Your inputs are kept fully transient.
+                  We do not ask for your social media passwords or financial information. Generation inputs may be processed by Google Gemini when you use our optional AI-powered generation feature.
                 </p>
               </div>
 
@@ -92,8 +91,6 @@ export default function AboutUs() {
 
             </div>
           </div>
-
-          {/* Our Approach */}
           <div className="space-y-6 pt-6 border-t border-zinc-200/50 dark:border-zinc-850">
             <h2 className="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-violet-500" />
