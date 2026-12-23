@@ -98,8 +98,7 @@ NameFuse is a username generation tool that combines rule-based methods with opt
               Our Approach
             </h2>
             <p className="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed">
-              NameFuse is a free tool for people who want fresh username ideas. The names it produces are suggestions built from rule-based combinations of words, prefixes, suffixes, and the keywords you enter. The guides and articles on this site are general informational content written to help you think through your choices.
-            </p>
+NameFuse is a free tool for people who want fresh username ideas. It combines rule-based generation with optional AI-powered suggestions. The generated names are suggestions based on your selected keywords, preferences, and generation settings. The guides and articles on this site provide general informational content to help you explore your options.            </p>
             <p className="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed">
               Our content is not professional branding, legal, trademark, or security advice, and we cannot guarantee that a generated name is available. Please check availability on the platform itself before you commit to a handle.
             </p>
